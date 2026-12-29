@@ -1,0 +1,17 @@
+# raw and large data: download from GEO instead
+data/*
+!data/samplesheet.csv
+!data/.gitkeep
+*.fastq*
+*.tar
+*.bam
+*.sam
+# workflow run files
+work/
+.nextflow*
+results_nf/
+# python
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
